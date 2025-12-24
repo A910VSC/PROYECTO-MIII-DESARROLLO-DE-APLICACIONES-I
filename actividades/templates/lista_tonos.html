@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Tonos de Cabello</title>
+</head>
+<body>
+    <h1>Catálogo de Tonos de Color de Cabello</h1>
+    <ul>
+        {% for tono in tonos %}
+            <li>
+                <strong>{{ tono.nombre }}</strong> - 
+                Código: {{ tono.codigo_color }}
+                <small>(Familia: {{ tono.familia }})</small>
+            </li>
+        {% empty %}
+            <li>No hay tonos de color disponibles en el catálogo.</li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
